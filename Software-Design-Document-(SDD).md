@@ -32,7 +32,7 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aceasta aplicatie este o aplicatie de tip desktop, neputand fi accesata de pe platforme mobile.
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Interacțiunea dintre componente (Component Interaction)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nefiind o aplicatie foarte complexa, toate operatiile necesare s-au realizat in functia main. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Deoarece nu sunt foarte multe resurse si nu este un program foarte complex, toate operatiile necesare se realizat in functia main. Se doreste folosirea unei bliblioteci java speciala pentru imagini (java.awt), care ofera o interfata grafica pentru utilizator.  
 
 ###### Elemente de testare (Testing Issues)
 
