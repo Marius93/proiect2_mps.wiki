@@ -22,7 +22,7 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Arhitectura sistemului (System Architecture) <br>
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Șabloane arhitecturale folosite (Architectural Patterns)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Aplicatia nu este o aplicatie care urmeaza un anumit tip de arhitectura, fiind o aplicatie destul de simpla.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Aplicatia nu este o aplicatie care urmeaza un anumit tip de arhitectura, fiind o aplicatie destul de simpla, care presupune doar alegerea unui algoritm de prelucrare de imagini si geometrie fractala.
 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Descrierea componentelor (Component Description)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Prelucrarea datelor pe care le primim la intrare se face in functia main, pe baza unui algoritm ales de noi.
