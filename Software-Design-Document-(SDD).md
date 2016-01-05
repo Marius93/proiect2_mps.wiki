@@ -22,32 +22,21 @@ dezvoltatorii software sa poata intelege si construi produsul in concordanta cu 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Arhitectura sistemului (System Architecture) <br>
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Șabloane arhitecturale folosite (Architectural Patterns)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TODO
-            
-###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Diagrama de arhitectură (Architecture Diagram)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TODO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Aplicatia nu este o aplicatie care urmeaza un anumit tip de arhitectura, fiind o aplicatie destul de simpla.
 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Descrierea componentelor (Component Description)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TODO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Prelucrarea datelor pe care le primim la intrare se face in functia main, pe baza unui algoritm ales de noi.
 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Restricțiile de implementare (Implementation Requirements)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Aceasta aplicatie este o aplicatie de tip desktop, neputand fi accesata de pe platforme mobile.
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Interacțiunea dintre componente (Component Interaction)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TODO
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Nefiind o aplicatie foarte complexa, toate operatiile necesare s-au realizat in functia main. 
 
-######Modelul interfeței cu utilizatorul (User Interface Design)
-
-######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Succesiunea interfețelor (Flowchart)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TODO
-
-######&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ferestrele aplicației (Screen Images)
-#####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TODO
 ###### Elemente de testare (Testing Issues)
 
 ###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Componente critice (Critical components)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; TODO
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Pentru testare si obtinerea unei imagini cat mai artistice, am incercat mai multe variante ale algoritmului. 
           
